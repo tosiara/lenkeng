@@ -16,6 +16,7 @@ Contents:
                      To compile it, you need libevent-dev. Then, you can use
                      something like this:
 
+                         apt-get install libevent-dev
                          gcc -o simple_receiver simple_receiver.c -levent
                          
   fallback.jpg: An image transmitted by simple_receiver when the data received
